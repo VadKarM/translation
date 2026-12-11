@@ -1,0 +1,6 @@
+venv/
+.idea/
+mydb/
+__pycache__/
+*.pyc
+.env
